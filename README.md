@@ -1,6 +1,6 @@
 # AI-Powered Smart Scientific Calculator & ESP32 Voice Assistant (PCB + Firmware)
 
-Custom 2-layer PCB manufacturing package and ESP32 I2S voice-to-LLM embedded firmware designed around a compact **Casio fx-991MS-inspired smart calculator** and **ESP32 voice assistant** architecture.
+Custom 2-layer PCB designs and ESP32 embedded firmware for a compact **Smart AI Calculator** (Casio fx-991MS / JS-82MS form factor).
 
 ---
 
@@ -8,7 +8,15 @@ Custom 2-layer PCB manufacturing package and ESP32 I2S voice-to-LLM embedded fir
 
 ```text
 AI-Smart-Calculator-ESP32-PCB/
-├── pcb/
+├── Smart AI Calculator/          # NEW: ESP32-S3-WROOM-1-N16R8 KiCad 8 PCB (OV2640, SSD1309 OLED, 50-key ENIG)
+│   ├── Smart_AI_Calculator.kicad_pro
+│   ├── Smart_AI_Calculator.kicad_sch
+│   ├── Smart_AI_Calculator.kicad_pcb
+│   ├── 3dmodels/                 # VRML 3D models (LiPo, OLED, OV2640 FPC)
+│   ├── manufacturing/            # Gerbers, Smart_AI_Calculator_gerbers.zip, BOM, CPL, DRC/ERC, 3D renders
+│   ├── scripts/                  # Parametric KiCad generator, 2-layer A* router, 1:1 fit-check PDF script
+│   └── README.md                 # Full ESP32-S3 hardware notes & pin mapping
+├── pcb/                          # Earlier revision: ESP32-WROOM-32E PCB manufacturing package
 │   ├── gerbers/                  # Fabrication Gerbers (.GTL, .GBL, .GTS, .GBS, .GTO, .GBO, .GKO) & Drill (.DRL)
 │   ├── BOM_Calculator.csv        # Complete LCSC/JLCPCB Bill of Materials (ESP32-WROOM-32E, TP4056, 20x tactile keys)
 │   ├── PickAndPlace_Calculator.xlsx # SMT centroid coordinates for assembly
@@ -17,6 +25,13 @@ AI-Smart-Calculator-ESP32-PCB/
 └── firmware/
     └── esp32_ai_assistant.ino    # ESP32 I2S Mic -> STT -> LLM -> 128x64 OLED Display firmware
 ```
+
+## Latest Hardware Revision: `Smart AI Calculator/` (ESP32-S3-WROOM-1-N16R8)
+See [Smart AI Calculator/README.md](Smart%20AI%20Calculator/README.md) for the complete pin mapping, power-path design (`AO3401A` + `SS34` + `TP4056`), bare 24-pin `OV2640` FPC camera regulators (`2.8V` / `1.2V`), `SSD1309` 2.42" SPI OLED, and 50-key ENIG carbon-pill keypad matrix.
+
+| Top View | Bottom View | Isometric View |
+| :---: | :---: | :---: |
+| ![Top](Smart%20AI%20Calculator/manufacturing/render_3d_top.png) | ![Bottom](Smart%20AI%20Calculator/manufacturing/render_3d_bottom.png) | ![Iso](Smart%20AI%20Calculator/manufacturing/render_3d_iso.png) |
 
 ---
 

@@ -1,0 +1,3848 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-29T16:40:04",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.0",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/5756d4f3-bb2c-584b-b642-ce04597cdd62",
+            "violations": [
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR001 [GND]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.3302
+                            },
+                            "uuid": "46c81227-2967-59b9-94ff-b74a9a5402e9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG001 [PWR_FLAG]",
+                            "pos": {
+                                "x": 0.254,
+                                "y": 0.381
+                            },
+                            "uuid": "82a34cee-374d-52a4-976d-aa3a1488d36f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+5V_VBUS' not found in symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR002 [+5V_VBUS]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 0.3302
+                            },
+                            "uuid": "9c56c3d9-d02e-50cf-95c8-3ad8caa089e7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG002 [PWR_FLAG]",
+                            "pos": {
+                                "x": 0.381,
+                                "y": 0.381
+                            },
+                            "uuid": "bfef66d0-3628-577b-b994-795af09c3214"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'VSYS' not found in symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR003 [VSYS]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 0.3302
+                            },
+                            "uuid": "c991c926-10e9-5783-b545-cc626d253bc0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'PWR_FLAG' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #FLG003 [PWR_FLAG]",
+                            "pos": {
+                                "x": 0.508,
+                                "y": 0.381
+                            },
+                            "uuid": "0b48879e-6096-5615-909b-492d569e9d1e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [TYPE-C-31-M-12]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 0.6604
+                            },
+                            "uuid": "f902f221-dfc9-5580-91c7-b9253843a175"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol J1 [TYPE-C-31-M-12]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 0.6604
+                            },
+                            "uuid": "f902f221-dfc9-5580-91c7-b9253843a175"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R1 [R]",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.9398
+                            },
+                            "uuid": "7a385d39-73e5-5b98-9284-f5011e9807fe"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR004 [GND]",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 0.9779
+                            },
+                            "uuid": "4c73e7f2-a411-5e41-a37c-4eebbb42b495"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R2 [R]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9398
+                            },
+                            "uuid": "48db4f73-8e8f-571d-8a0d-5e344c0dd9ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR005 [GND]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 0.9779
+                            },
+                            "uuid": "bc47bbac-3889-5e3e-8db8-0ee884c45cc2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C]",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 1.143
+                            },
+                            "uuid": "bf2b3286-ab70-5552-81e8-bbbf9143d352"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.143
+                            },
+                            "uuid": "1bdee52c-94fe-50f0-b97b-137149b77025"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR011 [GND]",
+                            "pos": {
+                                "x": 0.3556,
+                                "y": 1.1811
+                            },
+                            "uuid": "886e17a9-a7db-5fec-8f5b-989bdb185867"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR012 [GND]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 1.1811
+                            },
+                            "uuid": "643becf9-1fbe-5e7e-9f91-82eb6ae13cf9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol U2 [TP4056]",
+                            "pos": {
+                                "x": 1.143,
+                                "y": 0.6604
+                            },
+                            "uuid": "b1a1b351-96cc-50b5-a3f9-ed571335dbcc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R3 [R]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 0.9398
+                            },
+                            "uuid": "dd241ce5-86d2-5f3e-8297-08d5cb4edb6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR006 [GND]",
+                            "pos": {
+                                "x": 0.9652,
+                                "y": 0.9779
+                            },
+                            "uuid": "2a37ed47-fa83-57cc-8986-56f9893e792e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D_Schottky' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D1 [D_Schottky]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.27
+                            },
+                            "uuid": "05611601-d406-5ce0-a9e8-7b0b4b207063"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+5V_VBUS' not found in symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR007 [+5V_VBUS]",
+                            "pos": {
+                                "x": 1.397,
+                                "y": 0.5207
+                            },
+                            "uuid": "e5b16080-b72f-5e4f-93db-948cba1d4474"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R4 [R]",
+                            "pos": {
+                                "x": 1.397,
+                                "y": 0.5588
+                            },
+                            "uuid": "4ab1d349-c00d-5901-bfeb-09b8239403ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol Q1 [AO3401A]",
+                            "pos": {
+                                "x": 0.8636,
+                                "y": 1.27
+                            },
+                            "uuid": "7ab7ca87-549d-5bc3-8781-534d10adfe11"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'LED' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D2 [LED]",
+                            "pos": {
+                                "x": 1.397,
+                                "y": 0.6604
+                            },
+                            "uuid": "4c7be2f2-a6b7-54b9-939f-256085880f46"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R6 [R]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 1.397
+                            },
+                            "uuid": "ba4be351-e37d-557d-8bfb-3bf0efb91df9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR009 [GND]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 1.4351
+                            },
+                            "uuid": "6c31b2eb-4b2f-57d4-9eb4-e808dd4f0d1e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+5V_VBUS' not found in symbol library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR008 [+5V_VBUS]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.5207
+                            },
+                            "uuid": "9d124566-7c02-514e-b6b9-432ba963c41f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R5 [R]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.5588
+                            },
+                            "uuid": "f9e7e7af-03c8-5f75-a96e-4ebb399f1ed1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'LED' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D3 [LED]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 0.6604
+                            },
+                            "uuid": "58db60be-6fa9-571f-8c9f-34256848a804"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [SW_SPDT]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.6002
+                            },
+                            "uuid": "09254c2b-4d94-5ba0-9117-9d869f4f4840"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol SW1 [SW_SPDT]",
+                            "pos": {
+                                "x": 0.5588,
+                                "y": 1.6002
+                            },
+                            "uuid": "09254c2b-4d94-5ba0-9117-9d869f4f4840"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol J2 [Conn_2P]",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 0.9398
+                            },
+                            "uuid": "44baec30-44d6-5c36-81ec-396aaa0de9a6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol U3 [LDO_SOT23_5]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.3208
+                            },
+                            "uuid": "f942851a-6575-5f23-9bae-964acfcc1f7e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R7 [R]",
+                            "pos": {
+                                "x": 0.8128,
+                                "y": 1.6002
+                            },
+                            "uuid": "4cb33c7b-8dfe-57b2-9c76-b1513f75f009"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR010 [GND]",
+                            "pos": {
+                                "x": 0.8128,
+                                "y": 1.6383
+                            },
+                            "uuid": "a533f0d4-3726-5462-adc3-ba7ddd2dde20"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.27
+                            },
+                            "uuid": "54710b57-fd62-5809-bf7a-03d7fa0e2fb9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol U4 [LDO_SOT23_5]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.6002
+                            },
+                            "uuid": "ddc0ed78-3c07-57e4-9439-a637bab04c49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR013 [GND]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.3081
+                            },
+                            "uuid": "9b02c963-bb49-51d9-b721-3d1e4fbf6a53"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C]",
+                            "pos": {
+                                "x": 1.6256,
+                                "y": 1.27
+                            },
+                            "uuid": "dfd95753-162c-580c-b3c3-c42de8371f08"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.4224
+                            },
+                            "uuid": "573954d8-b4fb-534f-ab08-f160f87bfac4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR014 [GND]",
+                            "pos": {
+                                "x": 1.6256,
+                                "y": 1.3081
+                            },
+                            "uuid": "18916d97-1ed0-54ee-a24a-144954d19e45"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR015 [GND]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.4605
+                            },
+                            "uuid": "25ed329c-c6dd-5a5f-a8c6-74cbb4f4853f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C]",
+                            "pos": {
+                                "x": 1.6256,
+                                "y": 1.4224
+                            },
+                            "uuid": "f343b341-14b1-5981-92ad-5f8147284d2c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR016 [GND]",
+                            "pos": {
+                                "x": 1.6256,
+                                "y": 1.4605
+                            },
+                            "uuid": "7636400c-054b-518a-8841-013a53e75eaa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.6002
+                            },
+                            "uuid": "e1aa65be-d169-512d-8363-f56bf60bf3a5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol U5 [LDO_SOT23_5]",
+                            "pos": {
+                                "x": 1.1938,
+                                "y": 1.8796
+                            },
+                            "uuid": "7af42ad7-276c-57f2-9b42-dcd2313f43c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR017 [GND]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.6383
+                            },
+                            "uuid": "1c39c3d7-3f7c-5042-bcff-979edd2c6d39"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C]",
+                            "pos": {
+                                "x": 1.6256,
+                                "y": 1.6002
+                            },
+                            "uuid": "de0e2b84-8192-5b4f-8d1d-2ccfacf07690"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR018 [GND]",
+                            "pos": {
+                                "x": 1.6256,
+                                "y": 1.6383
+                            },
+                            "uuid": "17453f54-e4a0-5340-bf84-1c4bb37496e0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR021 [+3V3]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.3335
+                            },
+                            "uuid": "dfbd9d70-f206-5f73-a99a-d684ed4dcca6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R8 [R]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.3716
+                            },
+                            "uuid": "24ca7524-4389-56de-9e82-f2fa7bce9809"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.8796
+                            },
+                            "uuid": "52841a95-7075-5124-b31b-c368159a9f0e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR019 [GND]",
+                            "pos": {
+                                "x": 1.524,
+                                "y": 1.9177
+                            },
+                            "uuid": "81150476-f980-52e4-96eb-c21175c76592"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C11 [C]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.4986
+                            },
+                            "uuid": "9acbbc5e-725f-5d1d-a16b-dffa6f5df601"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C10 [C]",
+                            "pos": {
+                                "x": 1.6256,
+                                "y": 1.8796
+                            },
+                            "uuid": "2f1f84d0-c50c-543e-9641-f6ef49ea09bb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR022 [GND]",
+                            "pos": {
+                                "x": 1.9812,
+                                "y": 1.5367
+                            },
+                            "uuid": "558c498f-7567-581c-9913-8e7e97b78f4f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR020 [GND]",
+                            "pos": {
+                                "x": 1.6256,
+                                "y": 1.9177
+                            },
+                            "uuid": "4b6cfc36-7cf8-53a7-8ca2-614dfb9fe7f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [ESP32-S3-WROOM-1]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.8128
+                            },
+                            "uuid": "e1270323-3bee-5a84-b81f-2f3dee4f91b0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol U1 [ESP32-S3-WROOM-1]",
+                            "pos": {
+                                "x": 2.413,
+                                "y": 0.8128
+                            },
+                            "uuid": "e1270323-3bee-5a84-b81f-2f3dee4f91b0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'SW_Push' doesn't match copy in library 'Switch'",
+                    "items": [
+                        {
+                            "description": "Symbol SW2 [SW_Push]",
+                            "pos": {
+                                "x": 2.1844,
+                                "y": 1.4224
+                            },
+                            "uuid": "de3aedba-1c39-521d-83e9-de720cceee72"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR023 [GND]",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 1.4224
+                            },
+                            "uuid": "b2eb297e-1e5c-55c1-bfdb-427c624c6674"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R10 [R]",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 1.7526
+                            },
+                            "uuid": "7099e315-729c-506a-8977-910979fd2077"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K1 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 2.3622
+                            },
+                            "uuid": "888db572-bfae-54d4-b205-bc13261fc3b3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K1 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 2.3622
+                            },
+                            "uuid": "888db572-bfae-54d4-b205-bc13261fc3b3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR024 [+3V3]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.3335
+                            },
+                            "uuid": "3121907e-3651-5f7e-8851-ab5f09400b56"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R11 [R]",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 1.8542
+                            },
+                            "uuid": "150d0f2c-0cf8-54c8-8f64-82adf808e8fc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R9 [R]",
+                            "pos": {
+                                "x": 2.3876,
+                                "y": 1.3716
+                            },
+                            "uuid": "aa76f288-01fd-5aae-85f5-e31e62fee113"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol U6 [MCP23017]",
+                            "pos": {
+                                "x": 0.6858,
+                                "y": 2.667
+                            },
+                            "uuid": "fa557b9b-4d83-58d9-8a13-607ee63369c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR030 [GND]",
+                            "pos": {
+                                "x": 2.032,
+                                "y": 1.8923
+                            },
+                            "uuid": "bb5edf1a-7758-5df8-8517-9d6448300a68"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K1 [D]",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 2.3622
+                            },
+                            "uuid": "e7103bd4-ac61-5aee-a3e7-284353072c8a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C14 [C]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 1.8542
+                            },
+                            "uuid": "63d703c3-46a4-568f-9e85-a706188e7d1e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR031 [GND]",
+                            "pos": {
+                                "x": 2.159,
+                                "y": 1.8923
+                            },
+                            "uuid": "8380550d-6790-570e-b9fd-b688aec1fa6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'SW_Push' doesn't match copy in library 'Switch'",
+                    "items": [
+                        {
+                            "description": "Symbol SW3 [SW_Push]",
+                            "pos": {
+                                "x": 2.54,
+                                "y": 1.4224
+                            },
+                            "uuid": "be8b7e16-8c80-54ff-801e-f61b018d74b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K2 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 2.3622
+                            },
+                            "uuid": "6708aadd-619b-519f-a64a-47583f561707"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K2 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 2.3622
+                            },
+                            "uuid": "6708aadd-619b-519f-a64a-47583f561707"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K11 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 2.6416
+                            },
+                            "uuid": "b691bba3-b21a-5d08-98b3-73529a733eb7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K11 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 2.6416
+                            },
+                            "uuid": "b691bba3-b21a-5d08-98b3-73529a733eb7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR025 [GND]",
+                            "pos": {
+                                "x": 2.5908,
+                                "y": 1.4224
+                            },
+                            "uuid": "93c11523-627c-5f03-bd29-65d2a3bbf6d0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K2 [D]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 2.3622
+                            },
+                            "uuid": "8c2c076e-b329-5380-a327-fccf0b1fccfa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K11 [D]",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 2.6416
+                            },
+                            "uuid": "b3c242af-60e4-5a26-8a6d-497c3719764d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR026 [+3V3]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 1.3843
+                            },
+                            "uuid": "c01b3a03-0015-577d-aaee-349a6ed72f39"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C12 [C]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 1.4224
+                            },
+                            "uuid": "917d2f3f-7bfd-59e2-be47-02a1ccf97d35"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR027 [GND]",
+                            "pos": {
+                                "x": 2.7432,
+                                "y": 1.4605
+                            },
+                            "uuid": "33e429ee-4354-5228-aa74-ab37f52ea43a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K12 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 2.6416
+                            },
+                            "uuid": "234ddb94-8b95-55fe-a493-6b9c7f2b969f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K12 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 2.6416
+                            },
+                            "uuid": "234ddb94-8b95-55fe-a493-6b9c7f2b969f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K3 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 2.3622
+                            },
+                            "uuid": "ee84c972-f80c-5e36-9653-c130010b0514"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K3 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 2.3622
+                            },
+                            "uuid": "ee84c972-f80c-5e36-9653-c130010b0514"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR028 [+3V3]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 1.3843
+                            },
+                            "uuid": "a5d6396d-e0a3-5be0-81c8-d459c7c1640d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR042 [+3V3]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 3.1369
+                            },
+                            "uuid": "fa5a7a6b-571b-5462-b30a-d9272a56e285"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C13 [C]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 1.4224
+                            },
+                            "uuid": "84202d34-a51a-5f87-84a5-cbb103364545"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR029 [GND]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 1.4605
+                            },
+                            "uuid": "0e4417d7-e885-5e64-96ad-f78c7f5a2b4a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol J3 [Conn_3P]",
+                            "pos": {
+                                "x": 2.667,
+                                "y": 1.778
+                            },
+                            "uuid": "1cc5c7cf-447a-5b8a-b0d6-5be78ae2471f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K21 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 2.921
+                            },
+                            "uuid": "ad6ddc7f-ce11-5e33-a447-ac5d6297b890"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K21 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 2.921
+                            },
+                            "uuid": "ad6ddc7f-ce11-5e33-a447-ac5d6297b890"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C19 [C]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 3.175
+                            },
+                            "uuid": "1eaa0136-ed6c-5a65-a475-0904c5943e2a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K12 [D]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 2.6416
+                            },
+                            "uuid": "df6dce5f-227c-5f36-a005-c2f36eb3b925"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR043 [GND]",
+                            "pos": {
+                                "x": 0.4572,
+                                "y": 3.2131
+                            },
+                            "uuid": "dea1f829-b5e0-507b-9786-52a748593c8b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K3 [D]",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 2.3622
+                            },
+                            "uuid": "a3efb585-abb0-5e4b-bd2d-6bb228828258"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K21 [D]",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 2.921
+                            },
+                            "uuid": "f1793c49-b87a-57c6-b672-749c8ef35b93"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR032 [+3V3]",
+                            "pos": {
+                                "x": 3.048,
+                                "y": 1.3589
+                            },
+                            "uuid": "a3dde961-d964-58d7-83f7-ed55e504fa5b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R12 [R]",
+                            "pos": {
+                                "x": 3.048,
+                                "y": 1.397
+                            },
+                            "uuid": "6644e082-eda6-525a-bffa-a9e9646bd1b7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K13 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 2.6416
+                            },
+                            "uuid": "71c2f107-005f-5acd-8e45-7c2a971c5bc4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K13 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 2.6416
+                            },
+                            "uuid": "71c2f107-005f-5acd-8e45-7c2a971c5bc4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K22 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 2.921
+                            },
+                            "uuid": "3f95052b-85c1-5b49-b24a-77965a87fe48"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K22 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 2.921
+                            },
+                            "uuid": "3f95052b-85c1-5b49-b24a-77965a87fe48"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K4 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 2.3622
+                            },
+                            "uuid": "44904602-a2e4-5027-8e21-1d83acbb63b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K4 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 2.3622
+                            },
+                            "uuid": "44904602-a2e4-5027-8e21-1d83acbb63b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR033 [+3V3]",
+                            "pos": {
+                                "x": 3.1496,
+                                "y": 1.3589
+                            },
+                            "uuid": "f8680921-e572-5fed-acc7-eef329797f8c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R13 [R]",
+                            "pos": {
+                                "x": 3.1496,
+                                "y": 1.397
+                            },
+                            "uuid": "516baaa1-4832-53f1-8088-3ef581ec971c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K22 [D]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 2.921
+                            },
+                            "uuid": "6050ac0d-a206-5947-a55c-28a4082be860"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K13 [D]",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 2.6416
+                            },
+                            "uuid": "84170418-8ce9-5eec-99e9-621d0e1b0bf5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K31 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 3.2004
+                            },
+                            "uuid": "9126272f-c26b-5edf-923e-438268ff50d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K31 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 3.2004
+                            },
+                            "uuid": "9126272f-c26b-5edf-923e-438268ff50d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K31 [D]",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 3.2004
+                            },
+                            "uuid": "848da355-e165-5af6-a7e6-9690b6bfe026"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR034 [+3V3]",
+                            "pos": {
+                                "x": 3.2512,
+                                "y": 1.3589
+                            },
+                            "uuid": "7f36c054-e2dd-5133-ab6d-6d9a047f45ba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K4 [D]",
+                            "pos": {
+                                "x": 2.6162,
+                                "y": 2.3622
+                            },
+                            "uuid": "0a1c5cfc-c127-532b-84f1-283ce34d87f4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R14 [R]",
+                            "pos": {
+                                "x": 3.2512,
+                                "y": 1.397
+                            },
+                            "uuid": "47f02c4a-4371-50ca-b4e3-a60fb7d6b20c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K23 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 2.921
+                            },
+                            "uuid": "ee856f6a-67a6-5da8-aac9-20ad1228207f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K23 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 2.921
+                            },
+                            "uuid": "ee856f6a-67a6-5da8-aac9-20ad1228207f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K14 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 2.6416
+                            },
+                            "uuid": "6176fb6d-8766-5d3e-94ca-bfad80953c85"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K14 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 2.6416
+                            },
+                            "uuid": "6176fb6d-8766-5d3e-94ca-bfad80953c85"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR035 [+3V3]",
+                            "pos": {
+                                "x": 3.3528,
+                                "y": 1.3589
+                            },
+                            "uuid": "7167f6d6-3ab6-5f84-b095-3b5dee6c9c79"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K32 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 3.2004
+                            },
+                            "uuid": "2bc5cb62-46fa-5485-bc6d-b2e9c7e875b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K32 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 3.2004
+                            },
+                            "uuid": "2bc5cb62-46fa-5485-bc6d-b2e9c7e875b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R15 [R]",
+                            "pos": {
+                                "x": 3.3528,
+                                "y": 1.397
+                            },
+                            "uuid": "78f65b79-993b-5cab-b47b-bb5a4e21c7c4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K23 [D]",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 2.921
+                            },
+                            "uuid": "923dd632-0095-5ef7-9c04-9bce77a6fa9e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K5 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 2.3622
+                            },
+                            "uuid": "f27dc3c0-9946-5b71-abf7-527ebb8e2b66"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K5 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 2.3622
+                            },
+                            "uuid": "f27dc3c0-9946-5b71-abf7-527ebb8e2b66"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K32 [D]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 3.2004
+                            },
+                            "uuid": "ffd27619-bc75-54c5-ad70-3b9273978da1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K14 [D]",
+                            "pos": {
+                                "x": 2.6162,
+                                "y": 2.6416
+                            },
+                            "uuid": "f03c739a-2202-5ae1-be9b-85b8cb5f09d2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K41 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 3.4798
+                            },
+                            "uuid": "4ee525f7-d2b7-53c4-b9cb-b9c4879a63e3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K41 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.3208,
+                                "y": 3.4798
+                            },
+                            "uuid": "4ee525f7-d2b7-53c4-b9cb-b9c4879a63e3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K41 [D]",
+                            "pos": {
+                                "x": 1.4732,
+                                "y": 3.4798
+                            },
+                            "uuid": "912308d9-3257-5f48-8a87-bef0735f38b8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K5 [D]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 2.3622
+                            },
+                            "uuid": "5af40508-cd4f-5eae-aa47-45b34e1238bd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K33 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 3.2004
+                            },
+                            "uuid": "adc5f07b-58dd-587c-a160-3469b2e94c03"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K33 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 3.2004
+                            },
+                            "uuid": "adc5f07b-58dd-587c-a160-3469b2e94c03"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol '+3V3' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR036 [+3V3]",
+                            "pos": {
+                                "x": 3.6576,
+                                "y": 1.1049
+                            },
+                            "uuid": "39d94811-6f40-5f4e-8c1d-add2e0681d9a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K24 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 2.921
+                            },
+                            "uuid": "89c85960-c20c-5ba2-b81d-fe8a6b74a115"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K24 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 2.921
+                            },
+                            "uuid": "89c85960-c20c-5ba2-b81d-fe8a6b74a115"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R16 [R]",
+                            "pos": {
+                                "x": 3.6576,
+                                "y": 1.143
+                            },
+                            "uuid": "12c69c15-1c9d-5276-838a-b356d3649d32"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C15 [C]",
+                            "pos": {
+                                "x": 3.6576,
+                                "y": 1.27
+                            },
+                            "uuid": "2fe00554-435a-53e4-b9a1-305c9bf115c6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K42 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 3.4798
+                            },
+                            "uuid": "3587e628-7356-5690-887d-8ff33a8a285c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K42 [KEY_ENIG]",
+                            "pos": {
+                                "x": 1.7018,
+                                "y": 3.4798
+                            },
+                            "uuid": "3587e628-7356-5690-887d-8ff33a8a285c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K15 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 2.6416
+                            },
+                            "uuid": "5142c0e1-deb1-59c1-b8db-0b769146a478"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K15 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 2.6416
+                            },
+                            "uuid": "5142c0e1-deb1-59c1-b8db-0b769146a478"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR037 [GND]",
+                            "pos": {
+                                "x": 3.6576,
+                                "y": 1.3081
+                            },
+                            "uuid": "41e21e4e-b1dc-5e1d-9493-081585cdd6e5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K33 [D]",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 3.2004
+                            },
+                            "uuid": "cecc8aea-0ed1-5d07-affb-82cff3e9f51a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K24 [D]",
+                            "pos": {
+                                "x": 2.6162,
+                                "y": 2.921
+                            },
+                            "uuid": "2fc64490-4aac-5ad9-8815-5220a288e8f7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K42 [D]",
+                            "pos": {
+                                "x": 1.8542,
+                                "y": 3.4798
+                            },
+                            "uuid": "565eae50-4125-51eb-8e19-b9095109431b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K15 [D]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 2.6416
+                            },
+                            "uuid": "5e91e790-d189-5055-a43f-ece231d4c9e8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K6 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 2.3622
+                            },
+                            "uuid": "208cd2d9-3ea5-5a1e-a263-892c3d8edd0a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K6 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 2.3622
+                            },
+                            "uuid": "208cd2d9-3ea5-5a1e-a263-892c3d8edd0a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'R' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol R17 [R]",
+                            "pos": {
+                                "x": 3.81,
+                                "y": 1.27
+                            },
+                            "uuid": "f9f802bb-3bc8-5456-8868-a30198042128"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [OV2640_FPC_24P]",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 0.6858
+                            },
+                            "uuid": "41d4ba36-597c-5070-9845-fef17389c10f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol J4 [OV2640_FPC_24P]",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 0.6858
+                            },
+                            "uuid": "41d4ba36-597c-5070-9845-fef17389c10f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR038 [GND]",
+                            "pos": {
+                                "x": 3.81,
+                                "y": 1.3081
+                            },
+                            "uuid": "72edf392-77f0-5a7a-b40d-ba89965ea443"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K34 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 3.2004
+                            },
+                            "uuid": "3cf0de3a-abb2-5a5e-834c-8c9adc848ca2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K34 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 3.2004
+                            },
+                            "uuid": "3cf0de3a-abb2-5a5e-834c-8c9adc848ca2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K43 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 3.4798
+                            },
+                            "uuid": "ce387b55-3d53-5b8e-aaf4-5fa91130d48c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K43 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.0828,
+                                "y": 3.4798
+                            },
+                            "uuid": "ce387b55-3d53-5b8e-aaf4-5fa91130d48c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K25 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 2.921
+                            },
+                            "uuid": "ad193bee-ab1b-58c1-996d-d7332462d438"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K25 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 2.921
+                            },
+                            "uuid": "ad193bee-ab1b-58c1-996d-d7332462d438"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K6 [D]",
+                            "pos": {
+                                "x": 3.3782,
+                                "y": 2.3622
+                            },
+                            "uuid": "9c6d8774-f28c-5197-8390-1289c8f1391a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K34 [D]",
+                            "pos": {
+                                "x": 2.6162,
+                                "y": 3.2004
+                            },
+                            "uuid": "3e12ab8e-e0f3-5e0f-a4a9-71b5ad2b0263"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K43 [D]",
+                            "pos": {
+                                "x": 2.2352,
+                                "y": 3.4798
+                            },
+                            "uuid": "ca1791e9-d5af-5f2d-b975-4790253a844b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C16 [C]",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.27
+                            },
+                            "uuid": "d405870e-e472-50d6-8146-553457933455"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K16 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 2.6416
+                            },
+                            "uuid": "a6c17c1e-4303-5ce4-ac33-757faeca0ed3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K16 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 2.6416
+                            },
+                            "uuid": "a6c17c1e-4303-5ce4-ac33-757faeca0ed3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR039 [GND]",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.3081
+                            },
+                            "uuid": "c91b10bb-7b62-535f-b945-d90f7c1c7e90"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K25 [D]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 2.921
+                            },
+                            "uuid": "1e8aeccb-b82a-590d-a7f6-6e25ca38113e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C17 [C]",
+                            "pos": {
+                                "x": 4.064,
+                                "y": 1.27
+                            },
+                            "uuid": "8284e5b9-40fd-5baf-b2a9-e08aefc86d5f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K44 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 3.4798
+                            },
+                            "uuid": "f8a50b9d-022a-575f-ac2e-d10e9aecabd4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K44 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.4638,
+                                "y": 3.4798
+                            },
+                            "uuid": "f8a50b9d-022a-575f-ac2e-d10e9aecabd4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR040 [GND]",
+                            "pos": {
+                                "x": 4.064,
+                                "y": 1.3081
+                            },
+                            "uuid": "e6537b5c-9ab1-5403-8bc6-fbc849bdc0cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K35 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 3.2004
+                            },
+                            "uuid": "e8c604ae-67e1-5b3b-8e83-623a84a03940"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K35 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 3.2004
+                            },
+                            "uuid": "e8c604ae-67e1-5b3b-8e83-623a84a03940"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol J5 [SSD1309_7P]",
+                            "pos": {
+                                "x": 3.9624,
+                                "y": 1.6256
+                            },
+                            "uuid": "9c1fd1aa-7509-55b1-bd7f-2fbe52c87769"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K16 [D]",
+                            "pos": {
+                                "x": 3.3782,
+                                "y": 2.6416
+                            },
+                            "uuid": "b61ebdbe-583b-5521-b2ba-7061f958899c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K7 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 2.3622
+                            },
+                            "uuid": "21e311da-dcc2-5543-bb3d-811a224f9632"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K7 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 2.3622
+                            },
+                            "uuid": "21e311da-dcc2-5543-bb3d-811a224f9632"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K26 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 2.921
+                            },
+                            "uuid": "492589cf-bb09-5cfc-af9a-3306f03b9849"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K26 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 2.921
+                            },
+                            "uuid": "492589cf-bb09-5cfc-af9a-3306f03b9849"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K44 [D]",
+                            "pos": {
+                                "x": 2.6162,
+                                "y": 3.4798
+                            },
+                            "uuid": "4107ea5c-7c21-5299-a6ed-8c89136c75ab"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C18 [C]",
+                            "pos": {
+                                "x": 4.1656,
+                                "y": 1.27
+                            },
+                            "uuid": "3e7fbf6f-b86c-5b65-8228-62d461ca0652"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'GND' doesn't match copy in library 'power'",
+                    "items": [
+                        {
+                            "description": "Symbol #PWR041 [GND]",
+                            "pos": {
+                                "x": 4.1656,
+                                "y": 1.3081
+                            },
+                            "uuid": "4e50d45f-90da-5be3-8467-8bb8664dc60a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K35 [D]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 3.2004
+                            },
+                            "uuid": "44a52972-c93e-53d0-af65-31be6691c10f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K7 [D]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 2.3622
+                            },
+                            "uuid": "e92e9bef-e7c4-56f8-87c9-ad1d139a5b0e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K26 [D]",
+                            "pos": {
+                                "x": 3.3782,
+                                "y": 2.921
+                            },
+                            "uuid": "0216c86d-3a7c-5e24-8f96-b31eeb7c6975"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K17 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 2.6416
+                            },
+                            "uuid": "d608140d-a8d0-5733-bb3a-9c92a063f5fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K17 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 2.6416
+                            },
+                            "uuid": "d608140d-a8d0-5733-bb3a-9c92a063f5fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K45 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 3.4798
+                            },
+                            "uuid": "7b5041d0-085e-530f-ad92-1b94bfa01f9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K45 [KEY_ENIG]",
+                            "pos": {
+                                "x": 2.8448,
+                                "y": 3.4798
+                            },
+                            "uuid": "7b5041d0-085e-530f-ad92-1b94bfa01f9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K36 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 3.2004
+                            },
+                            "uuid": "8a810b76-63e2-51f6-94e7-037e21e1b2f0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K36 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 3.2004
+                            },
+                            "uuid": "8a810b76-63e2-51f6-94e7-037e21e1b2f0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K45 [D]",
+                            "pos": {
+                                "x": 2.9972,
+                                "y": 3.4798
+                            },
+                            "uuid": "e0802147-0f3f-5d8a-9a7a-7ff9b897b49e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K17 [D]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 2.6416
+                            },
+                            "uuid": "4b7aed11-8f75-56cf-b685-58195338602c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K8 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 2.3622
+                            },
+                            "uuid": "539198be-ad89-5f5f-90b3-3f1c5cc23392"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K8 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 2.3622
+                            },
+                            "uuid": "539198be-ad89-5f5f-90b3-3f1c5cc23392"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K27 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 2.921
+                            },
+                            "uuid": "ebcd7677-9400-5fef-8251-5998fd8ff4d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K27 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 2.921
+                            },
+                            "uuid": "ebcd7677-9400-5fef-8251-5998fd8ff4d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K36 [D]",
+                            "pos": {
+                                "x": 3.3782,
+                                "y": 3.2004
+                            },
+                            "uuid": "c3ef85aa-bdc6-591b-8262-47fe353433fa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K46 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 3.4798
+                            },
+                            "uuid": "4cfff0c0-beae-56ce-b855-715dbcf2ae5e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K46 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.2258,
+                                "y": 3.4798
+                            },
+                            "uuid": "4cfff0c0-beae-56ce-b855-715dbcf2ae5e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K27 [D]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 2.921
+                            },
+                            "uuid": "8d30ed23-78ae-5e7f-aeb8-df69e4585c21"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K8 [D]",
+                            "pos": {
+                                "x": 4.1402,
+                                "y": 2.3622
+                            },
+                            "uuid": "07ba884e-4f76-5500-8f5f-919a78c8c8cf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K18 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 2.6416
+                            },
+                            "uuid": "015a286d-bbc5-555b-ae42-a73082d9552c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K18 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 2.6416
+                            },
+                            "uuid": "015a286d-bbc5-555b-ae42-a73082d9552c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K37 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 3.2004
+                            },
+                            "uuid": "cd23b24f-2fd7-593a-bc1a-0ea658239ca8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K37 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 3.2004
+                            },
+                            "uuid": "cd23b24f-2fd7-593a-bc1a-0ea658239ca8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K46 [D]",
+                            "pos": {
+                                "x": 3.3782,
+                                "y": 3.4798
+                            },
+                            "uuid": "76018955-5709-520e-a455-afb5cb04bc6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K18 [D]",
+                            "pos": {
+                                "x": 4.1402,
+                                "y": 2.6416
+                            },
+                            "uuid": "c7b1ddda-3f0f-52c1-940e-446908ed9d37"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K37 [D]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 3.2004
+                            },
+                            "uuid": "4bfa3dab-7f1d-50a0-94a6-1ae718469d8b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K28 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 2.921
+                            },
+                            "uuid": "f76db0f8-8cbc-50a5-8455-78e4753a7c04"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K28 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 2.921
+                            },
+                            "uuid": "f76db0f8-8cbc-50a5-8455-78e4753a7c04"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K9 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 2.3622
+                            },
+                            "uuid": "a0dda1c0-ae98-5323-88b9-8745d50ca1a1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K9 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 2.3622
+                            },
+                            "uuid": "a0dda1c0-ae98-5323-88b9-8745d50ca1a1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K47 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 3.4798
+                            },
+                            "uuid": "c3904c15-52ca-5499-b05c-1bd562654b01"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K47 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.6068,
+                                "y": 3.4798
+                            },
+                            "uuid": "c3904c15-52ca-5499-b05c-1bd562654b01"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K28 [D]",
+                            "pos": {
+                                "x": 4.1402,
+                                "y": 2.921
+                            },
+                            "uuid": "2f5524eb-358a-5f04-98bf-56f033913d14"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K9 [D]",
+                            "pos": {
+                                "x": 4.5212,
+                                "y": 2.3622
+                            },
+                            "uuid": "b97ff06f-a431-5418-841d-2a5830b0c2c1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K19 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 2.6416
+                            },
+                            "uuid": "17c76431-4133-5f74-90a2-f0989db93977"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K19 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 2.6416
+                            },
+                            "uuid": "17c76431-4133-5f74-90a2-f0989db93977"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K38 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 3.2004
+                            },
+                            "uuid": "e76f68f7-87e2-5891-8cd7-ce7f8fc3da89"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K38 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 3.2004
+                            },
+                            "uuid": "e76f68f7-87e2-5891-8cd7-ce7f8fc3da89"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K47 [D]",
+                            "pos": {
+                                "x": 3.7592,
+                                "y": 3.4798
+                            },
+                            "uuid": "ce050e86-5f64-5bf4-abc9-8d732c1e1477"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K38 [D]",
+                            "pos": {
+                                "x": 4.1402,
+                                "y": 3.2004
+                            },
+                            "uuid": "cf7fb5c6-edbc-5667-815a-a0e9af1c3f88"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K19 [D]",
+                            "pos": {
+                                "x": 4.5212,
+                                "y": 2.6416
+                            },
+                            "uuid": "0306bc5f-81c2-5b87-8c69-e527d5c109fb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K29 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 2.921
+                            },
+                            "uuid": "260ba1f9-10e0-5898-bf0d-96d6609bc8f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K29 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 2.921
+                            },
+                            "uuid": "260ba1f9-10e0-5898-bf0d-96d6609bc8f3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K48 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 3.4798
+                            },
+                            "uuid": "859bd890-55ae-55f2-94b5-5cfc460dbb48"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K48 [KEY_ENIG]",
+                            "pos": {
+                                "x": 3.9878,
+                                "y": 3.4798
+                            },
+                            "uuid": "859bd890-55ae-55f2-94b5-5cfc460dbb48"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K10 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 2.3622
+                            },
+                            "uuid": "c6380eab-8e51-5ac0-a9a1-1c84a958a02c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K10 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 2.3622
+                            },
+                            "uuid": "c6380eab-8e51-5ac0-a9a1-1c84a958a02c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K29 [D]",
+                            "pos": {
+                                "x": 4.5212,
+                                "y": 2.921
+                            },
+                            "uuid": "7dcbc720-f0dc-5896-b0fe-bfb91e805440"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K48 [D]",
+                            "pos": {
+                                "x": 4.1402,
+                                "y": 3.4798
+                            },
+                            "uuid": "d9449774-fc94-5d1a-9152-4bab144c317f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K39 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 3.2004
+                            },
+                            "uuid": "f11882a1-8e9a-5eb8-a609-bc335811f415"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K39 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 3.2004
+                            },
+                            "uuid": "f11882a1-8e9a-5eb8-a609-bc335811f415"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K20 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 2.6416
+                            },
+                            "uuid": "0489c51b-fe04-56a2-a9a2-cf61c9c0d9ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K20 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 2.6416
+                            },
+                            "uuid": "0489c51b-fe04-56a2-a9a2-cf61c9c0d9ac"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K10 [D]",
+                            "pos": {
+                                "x": 4.9022,
+                                "y": 2.3622
+                            },
+                            "uuid": "0fee102b-e2ab-5bbe-b0c3-e07fb682f0e0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K39 [D]",
+                            "pos": {
+                                "x": 4.5212,
+                                "y": 3.2004
+                            },
+                            "uuid": "3f31e45f-77e0-5141-9ba9-29df3168a918"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K20 [D]",
+                            "pos": {
+                                "x": 4.9022,
+                                "y": 2.6416
+                            },
+                            "uuid": "0e57ad95-e5b7-5e19-8a68-74a785297a46"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K30 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 2.921
+                            },
+                            "uuid": "a9110050-783e-5de4-8135-59d314685325"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K30 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 2.921
+                            },
+                            "uuid": "a9110050-783e-5de4-8135-59d314685325"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K49 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 3.4798
+                            },
+                            "uuid": "ec4d0db2-493c-5888-964f-9b04289b0cc1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K49 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.3688,
+                                "y": 3.4798
+                            },
+                            "uuid": "ec4d0db2-493c-5888-964f-9b04289b0cc1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K49 [D]",
+                            "pos": {
+                                "x": 4.5212,
+                                "y": 3.4798
+                            },
+                            "uuid": "1bdc95a8-b089-5a02-b747-91402dbb7774"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K30 [D]",
+                            "pos": {
+                                "x": 4.9022,
+                                "y": 2.921
+                            },
+                            "uuid": "d21ccc45-037f-500d-9018-feefb432d43a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K40 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 3.2004
+                            },
+                            "uuid": "db931b78-de37-5718-ae12-a213672ed192"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K40 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 3.2004
+                            },
+                            "uuid": "db931b78-de37-5718-ae12-a213672ed192"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K40 [D]",
+                            "pos": {
+                                "x": 4.9022,
+                                "y": 3.2004
+                            },
+                            "uuid": "96ce09eb-395f-520d-9b26-d4b067b4a4c4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "The current configuration does not include the footprint library 'Casio991MS'",
+                    "items": [
+                        {
+                            "description": "Symbol K50 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 3.4798
+                            },
+                            "uuid": "b2b69bcb-f5ed-58eb-a946-378307988d82"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "footprint_link_issues"
+                },
+                {
+                    "description": "The current configuration does not include the symbol library 'Calculator'",
+                    "items": [
+                        {
+                            "description": "Symbol K50 [KEY_ENIG]",
+                            "pos": {
+                                "x": 4.7498,
+                                "y": 3.4798
+                            },
+                            "uuid": "b2b69bcb-f5ed-58eb-a946-378307988d82"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_issues"
+                },
+                {
+                    "description": "Symbol 'D' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol D_K50 [D]",
+                            "pos": {
+                                "x": 4.9022,
+                                "y": 3.4798
+                            },
+                            "uuid": "f984881e-337a-5223-a888-ca2bfd785490"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "Smart_AI_Calculator.kicad_sch"
+}

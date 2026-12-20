@@ -9,3 +9,6 @@ venv/
 *.out
 .DS_Store
 Thumbs.db
+*.lck
+.history/
+*-backups/

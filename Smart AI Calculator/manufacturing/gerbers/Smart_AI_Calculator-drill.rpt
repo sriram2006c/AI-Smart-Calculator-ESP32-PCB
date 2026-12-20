@@ -1,0 +1,25 @@
+Drill report for Smart_AI_Calculator.kicad_pcb
+Created on 2026-11-30T19:38:45
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  B.Cu                      back
+
+
+Drill file 'Smart_AI_Calculator-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (503 holes))
+    T2  0.700mm  0.0276"  (4 holes))
+    T3  1.000mm  0.0394"  (10 holes))
+
+    Total plated holes count 517
+
+
+Drill file 'Smart_AI_Calculator-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+    T1  2.200mm  0.0866"  (4 holes))
+
+    Total unplated holes count 4
